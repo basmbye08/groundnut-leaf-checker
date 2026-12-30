@@ -1,0 +1,103 @@
+{
+  "threshold": 0.62,
+  "split_sizes": {
+    "train": 8164,
+    "validation": 1630,
+    "test": 1630
+  },
+  "baselines": {
+    "majority_class_test_accuracy": 0.44785276073619634,
+    "colour_histogram_test_accuracy": 0.7460122699386503,
+    "colour_histogram_external_accuracy": 0.43209876543209874
+  },
+  "same_region_test": {
+    "images": 1630,
+    "classes_present": [
+      "healthy",
+      "leaf_spot",
+      "rust"
+    ],
+    "accuracy": 0.9368098159509203,
+    "macro_f1": 0.9358873710080838,
+    "share_answered": 0.9564417177914111,
+    "accuracy_when_answered": 0.9525336754329699,
+    "report": {
+      "healthy": {
+        "precision": 0.8934624697336562,
+        "recall": 0.9111111111111111,
+        "f1-score": 0.902200488997555,
+        "support": 405.0
+      },
+      "leaf_spot": {
+        "precision": 0.9361111111111111,
+        "recall": 0.9232876712328767,
+        "f1-score": 0.9296551724137931,
+        "support": 730.0
+      },
+      "rust": {
+        "precision": 0.9738430583501007,
+        "recall": 0.9777777777777777,
+        "f1-score": 0.9758064516129032,
+        "support": 495.0
+      },
+      "accuracy": 0.9368098159509203,
+      "macro avg": {
+        "precision": 0.934472213064956,
+        "recall": 0.9373921867072551,
+        "f1-score": 0.9358873710080838,
+        "support": 1630.0
+      },
+      "weighted avg": {
+        "precision": 0.9369728375684304,
+        "recall": 0.9368098159509203,
+        "f1-score": 0.9368488757389362,
+        "support": 1630.0
+      }
+    }
+  },
+  "external_region_test": {
+    "images": 1620,
+    "classes_present": [
+      "healthy",
+      "leaf_spot",
+      "rust"
+    ],
+    "accuracy": 0.7351851851851852,
+    "macro_f1": 0.7037389218137191,
+    "share_answered": 0.7148148148148148,
+    "accuracy_when_answered": 0.8151986183074266,
+    "report": {
+      "healthy": {
+        "precision": 0.6981424148606811,
+        "recall": 0.7516666666666667,
+        "f1-score": 0.723916532905297,
+        "support": 600.0
+      },
+      "leaf_spot": {
+        "precision": 0.8483221476510067,
+        "recall": 0.7022222222222222,
+        "f1-score": 0.7683890577507598,
+        "support": 900.0
+      },
+      "rust": {
+        "precision": 0.47161572052401746,
+        "recall": 0.9,
+        "f1-score": 0.6189111747851003,
+        "support": 120.0
+      },
+      "accuracy": 0.7351851851851852,
+      "macro avg": {
+        "precision": 0.6726934276785684,
+        "recall": 0.7846296296296296,
+        "f1-score": 0.7037389218137191,
+        "support": 1620.0
+      },
+      "weighted avg": {
+        "precision": 0.7647958446081461,
+        "recall": 0.7351851851851852,
+        "f1-score": 0.7408453164772063,
+        "support": 1620.0
+      }
+    }
+  }
+}

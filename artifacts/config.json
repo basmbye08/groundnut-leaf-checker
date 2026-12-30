@@ -1,0 +1,10 @@
+{
+  "classes": [
+    "healthy",
+    "leaf_spot",
+    "rust"
+  ],
+  "threshold": 0.62,
+  "tensorflow": "2.22.0",
+  "quick_trial": false
+}
